@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Attack 01",
+    "Attack 02",
+    "Attack 03",
+    "Heavy Attack",
+    "Cast",
+    "Channel",
+    "Dodge",
+    "Hit Reaction",
+    "Stagger",
+    "Death",
+    "Respawn",
+    "Gather Wood",
+    "Mine Ore"
+  ]
+}
